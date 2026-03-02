@@ -1,0 +1,17 @@
+/*
+Theme Name: CCR
+Theme URI: http://example.com/ccr
+Author: flyingstars
+Author URI: http://example.com
+Description: Custom theme for CCR 
+Version: 1.0
+License: GNU General Public License v2 or later
+License URI: http://www.gnu.org/licenses/gpl-2.0.html
+Tags: custom-theme, responsive
+Text Domain: ccr
+*/
+
+body {
+    background-color: #f0f0f0;
+    font-family: Arial, sans-serif;
+}
